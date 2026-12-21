@@ -1,0 +1,10 @@
+name: ara3385
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Patterns in Nature Explorer — explores natural patterns term by term: nth term, running sum, average and what comes next (ARA 3385, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3385:
+    main: src/main.cr
