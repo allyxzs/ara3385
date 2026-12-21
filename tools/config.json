@@ -1,0 +1,33 @@
+{
+ "n": 3385,
+ "name": "Patterns in Nature Explorer",
+ "function": "explores natural patterns term by term: nth term, running sum, average and what comes next",
+ "palette": "#65a30d",
+ "layout": "pilltop",
+ "port": 33850,
+ "defaults": [
+  8.0,
+  1.618,
+  10.0,
+  1.0
+ ],
+ "result": [
+  22.56,
+  152.81,
+  15.28,
+  24.18
+ ],
+ "inputs": [
+  "First term",
+  "Step between terms",
+  "How many terms",
+  "Scale factor"
+ ],
+ "outputs": [
+  "Last term",
+  "Sum of terms",
+  "Average term",
+  "Next term"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M96 20 #65a30d50 24 24 52 24 96 #65a30d68 94 94 66 96 20Z M28 92 #65a30d48 62 70 42 92 26\" fill=\"none\" stroke=\"#65a30d\" stroke-width=\"7\"/></svg>"
+}
